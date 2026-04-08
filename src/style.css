@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.head{
+    background-color: black;
+    padding: 15px;
+}
+
+
+.title{
+    color: white;
+    display: inline;
+    padding-right: 60%;
+}
+.divider p{
+    color: grey;
+    display: inline;
+}
+
+.divider span{
+    color: grey;
+    display: inline;
+}
+
+.divider{
+    display: inline;
+}
+
+.divider p:hover{
+    cursor: pointer;
+    color: white;
+}
+
+.search{
+    width: 60%;
+    padding: 10px;
+}
+
+.searchbar{
+    padding: 50px;
+    text-align: center;
+}
+
+.products{
+    width: 230px;
+    border: 2px solid black;
+}
+
+.product-box{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+}
+
+.abt-us{
+    text-align: center;
+    padding: 10px;
+    padding-top: 50px;
+}
+
+#abt-us{
+    padding-bottom: 30px;
+}
+
+.contact{
+    color: white;
+    text-align: center;
+}
+
+footer{
+    background-color: black;
+}
+
+h2{
+    padding: 5px;
+}
+
+.details p{
+    color: grey;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.products p:hover{
+    background-color: gold;
+    cursor: pointer;
+}
